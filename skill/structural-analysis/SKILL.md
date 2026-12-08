@@ -56,8 +56,10 @@ These references are explanatory materials, not mandatory procedures or independ
 
 ## Attribution and license
 
-This skill is a draft adaptation of the general structural analysis materials supplied by aNitMotD from the Entry repository. The two reference files retain their original body text; repository-specific Direct Access Notices have been replaced with source notices for this standalone skill.
+This skill is adapted from aNitMotD's publicly disclosed general structural analysis materials in the [Structural Analysis Entry repository](https://github.com/aNitMotD/structural-analysis-entry).
 
-Proposed distribution license for this skill and its reference materials: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+The two reference files retain their original body text; repository-specific Direct Access Notices have been replaced with source notices for standalone skill use.
 
-The original repository URL and preferred attribution should be confirmed before public release. No claim of universal applicability or verified cross-model performance is made.
+This skill and its reference materials are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+No claim of universal applicability or verified cross-model performance is made.
