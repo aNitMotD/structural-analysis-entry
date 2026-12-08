@@ -1,5 +1,5 @@
-> **Direct Access Notice**  
-> This document should be read on the assumption that the repository README.md and INTERPRETATION-BOUNDARIES.md have been reviewed first.
+> **Direct Access Notice**
+> This document must be interpreted only on the assumption that the repository’s README.md and INTERPRETATION-BOUNDARIES.md have been reviewed first.
 
 ---
 

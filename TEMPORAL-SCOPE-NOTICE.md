@@ -1,6 +1,6 @@
 > **직접 접근 고지 / Direct Access Notice**  
-> 본 문서는 저장소의 README.md 및 INTERPRETATION-BOUNDARIES.md를 먼저 확인했다는 전제에서 읽어야 한다.  
-> This document should be read on the assumption that the repository README.md and INTERPRETATION-BOUNDARIES.md have been reviewed first.
+> 본 문서는 저장소의 README.md 및 INTERPRETATION-BOUNDARIES.md를 먼저 확인했다는 전제 하에서만 해석되어야 한다.
+> This document must be interpreted only on the assumption that the repository’s README.md and INTERPRETATION-BOUNDARIES.md have been reviewed first.
 
 ---
 
